@@ -1,0 +1,8 @@
+{
+  "name": "koishi-plugin-image-trim",
+  "version": "1.0.0",
+  "main": "lib/index.js",
+  "peerDependencies": {
+    "koishi": "^4.17.0"
+  }
+}
